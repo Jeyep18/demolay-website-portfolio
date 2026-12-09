@@ -1,6 +1,6 @@
 # Naga City Chapter No. 120 website
 
-[View the live chapter website](https://nccdemolay.naga-demolay-120-b0d24c.workers.dev)
+[View the live chapter website](https://nccdemolay.jeyep.workers.dev/)
 
 A public website for a local Order of DeMolay chapter. Visitors can learn about the chapter, browse event recaps and find out how to ask about membership.
 
